@@ -155,7 +155,7 @@ class ChargeSchedule(object):
         return result
 
 
-class ScheduledCharge(object):
+class ScheduledCharge():
     def __init__(self, start_time, duration):
         self.start_time = start_time
         self.duration = duration
