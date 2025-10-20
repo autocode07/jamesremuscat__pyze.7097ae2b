@@ -137,6 +137,7 @@ class ChargeSchedule(object):
         return self._schedule.__delitem__(key)
 
     def items(self):
+        """TODO: Implement this function"""
         return self._schedule.items()
 
     def __iter__(self):
